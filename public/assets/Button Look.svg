@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280.86 55.05">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        font-family: Soliden-Regular, Soliden;
+        font-size: 21.1px;
+      }
+
+      .cls-3 {
+        fill: #4d4d4d;
+      }
+
+      .cls-4 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-6 {
+        fill: #f1eb60;
+      }
+
+      .cls-7 {
+        fill: #768e54;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <path class="cls-7" d="M217.01,10.72v9.99c0,18.97-15.36,34.33-34.33,34.33H10.72c-5.91,0-10.72-4.78-10.72-10.72V10.72C0,4.81,4.81,0,10.72,0h195.56c5.94,0,10.72,4.81,10.72,10.72"/>
+    <path class="cls-6" d="M280.86,5.77v43.52c0,3.18-2.59,5.75-5.77,5.75h-43.48c-5.94,0-10.75-4.81-10.75-10.72v-9.97c0-18.97,15.36-34.36,34.33-34.36h19.89c3.18,0,5.77,2.59,5.77,5.77"/>
+    <text class="cls-2" transform="translate(25.4 34.07)"><tspan class="cls-1" x="0" y="0">Exp</tspan><tspan class="cls-5" x="33.11" y="0">l</tspan><tspan class="cls-1" x="37.06" y="0">or</tspan><tspan class="cls-5" x="56.11" y="0">e</tspan><tspan class="cls-1" x="67.38" y="0"> </tspan><tspan class="cls-5" x="71.63" y="0">O</tspan><tspan class="cls-1" x="85.85" y="0">ur </tspan><tspan class="cls-4" x="108.71" y="0">W</tspan><tspan class="cls-1" x="127.47" y="0">or</tspan><tspan x="146.52" y="0">k</tspan></text>
+    <polygon class="cls-3" points="249.82 41.14 247.55 38.7 259.58 27.52 247.55 16.34 249.82 13.9 264.47 27.52 249.82 41.14"/>
+  </g>
+</svg>

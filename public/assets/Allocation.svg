@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 112.76 112.76">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 2px;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-1, .cls-3 {
+        stroke: #f1eb60;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        opacity: .7;
+      }
+
+      .cls-3 {
+        stroke-width: 5px;
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-2" y="1.5" width="111.26" height="111.26"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g class="cls-4">
+      <g class="cls-5">
+        <path class="cls-1" d="M110.26,57.13c0,30.17-24.46,54.63-54.63,54.63S1,87.3,1,57.13,25.46,2.5,55.63,2.5"/>
+      </g>
+    </g>
+    <path class="cls-3" d="M55.63,2.5c30.17,0,54.63,24.46,54.63,54.63"/>
+  </g>
+</svg>
