@@ -8,7 +8,7 @@ import {
 
 const projects = [
     {
-        name: "AETHER",
+        name: "EliDA",
         logoColor: "#007676",
         meta: ["[ STRATEGY ]", "[ CATEGORY ]", "[ YEAR : 2024 ]"],
         desc: "Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.",
@@ -58,14 +58,14 @@ export default function App() {
                             <div className="project-slide grid grid-cols-1 lg:grid-cols-[1fr_1.5fr] gap-10 md:gap-[60px] box-border items-stretch px-5 md:px-[60px]">
                                 {/* Column 1: Middle Panel */}
                                 <div className="project-middle-panel flex flex-col justify-start">
-                                    <div 
+                                    <div
                                         className="project-logo-box w-24 h-24 md:w-[140px] md:h-[140px] flex items-center justify-center p-[15px] rounded-xl mb-[20px] md:mb-[30px] transition-transform duration-300 hover:scale-105"
                                         style={{ backgroundColor: project.logoColor }}
                                     >
                                         <span className="text-white font-black text-xl md:text-2xl uppercase">{project.name}</span>
                                     </div>
                                     <h3 className="project-name font-['Soliden-Bold'] text-5xl md:text-[5rem] text-primary leading-none mb-5 uppercase">{project.name}</h3>
-                                    
+
                                     <div className="project-meta flex flex-wrap gap-3 md:gap-5 font-['Soliden'] text-sm md:text-[1.1rem] text-primary font-medium tracking-[1px] mb-10 md:mb-20">
                                         {project.meta.map((m, i) => <span key={i}>{m}</span>)}
                                     </div>
@@ -76,7 +76,7 @@ export default function App() {
                                             <a href="#" className="btn-cta">
                                                 <span className="btn-text">Explore Project</span>
                                                 <span className="btn-icon">
-                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M9 18l6-6-6-6"/></svg>
+                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M9 18l6-6-6-6" /></svg>
                                                 </span>
                                             </a>
                                             <div className="flex gap-2">
